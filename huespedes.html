@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huéspedes — Minicasa Rocura</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">Minicasa <small>Rocura</small></a>
+    <nav class="main-nav">
+      <a href="index.html">La cabaña</a>
+      <a href="explora.html">Explora Valdivia</a>
+      <a href="huespedes.html" class="current">Huéspedes</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+  </div>
+</header>
+
+<!-- Puerta de acceso -->
+<div id="gate-wrap" class="gate-wrap">
+  <form id="gate-form" class="gate-card">
+    <p class="eyebrow">Solo huéspedes</p>
+    <h2 style="font-size:1.4rem;">Ingresa la clave de acceso</h2>
+    <p style="font-size:.9rem;color:#5b6360;">La clave te la enviamos junto con la confirmación de tu reserva.</p>
+    <input id="gate-input" type="text" autocomplete="off" placeholder="Clave de acceso" required>
+    <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center;margin-top:6px;">Entrar</button>
+    <p id="gate-error" class="gate-error"></p>
+    <p class="gate-hint">¿No tienes la clave? Escríbenos a <a href="https://wa.me/56972010367" target="_blank" rel="noopener" style="text-decoration:underline;">WhatsApp</a>.</p>
+  </form>
+</div>
+
+<!-- Contenido protegido -->
+<div id="gate-content" class="hidden">
+
+  <section style="padding-top:48px;">
+    <div class="wrap">
+      <p class="eyebrow">Bienvenido/a</p>
+      <h2>Reglas de la casa</h2>
+      <ul class="reglas-list">
+        <li>Check-in a partir de las 16:00 hrs y check-out hasta las 11:00 hrs.</li>
+        <li>Capacidad máxima: 2 personas.</li>
+        <li>No se permite fumar dentro de la cabaña.</li>
+        <li>No se permiten mascotas, salvo acuerdo previo.</li>
+        <li>Por favor evita ruidos molestos después de las 22:00 hrs.</li>
+        <li>Al retirarte, deja la llave donde te indicamos y avísanos por WhatsApp.</li>
+        <li>Cualquier daño o desperfecto, cuéntanos apenas lo notes.</li>
+      </ul>
+      <p style="margin-top:18px;font-size:.85rem;color:#5b6360;">
+        <em>Edita esta lista en <code>huespedes.html</code> con las reglas reales de tu cabaña.</em>
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-alt">
+    <div class="wrap">
+      <p class="eyebrow">Conexión</p>
+      <h2>WiFi</h2>
+      <div class="wifi-card">
+        <div class="wifi-field">
+          <span>Red</span>
+          <b>NOMBRE_DE_TU_RED</b>
+        </div>
+        <div class="wifi-field">
+          <span>Clave</span>
+          <b>CLAVE_DE_TU_WIFI</b>
+        </div>
+      </div>
+      <p style="margin-top:14px;font-size:.85rem;color:#5b6360;">
+        <em>Reemplaza estos dos campos en <code>huespedes.html</code> con el nombre y la clave real de tu red WiFi.</em>
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap contacto-cta">
+      <p class="eyebrow">¿Algo no funciona o tienes dudas?</p>
+      <h2>Escríbenos</h2>
+      <a class="btn btn-whatsapp" href="https://wa.me/56972010367" target="_blank" rel="noopener">+56 9 7201 0367</a>
+    </div>
+  </section>
+
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="brand" style="color:#fff;">Minicasa Rocura</span>
+    <span class="foot-note">Villa Rocura, Valdivia · © 2026</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
